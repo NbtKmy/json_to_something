@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>JSON → Markdown/PDF</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>JSON‑Datei hochladen</h1>
+<input type="file" id="fileInput" accept=".json">
+<button id="previewBtn" disabled>Inhalt generieren</button>
+
+<h2>Vorschau</h2>
+<pre id="preview"></pre>
+
+<h2>Download</h2>
+<button id="downloadMD" disabled>Als Markdown herunterladen</button>
+
+<script src="./src/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+
+</body>
+</html>
